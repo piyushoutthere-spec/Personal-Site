@@ -33,6 +33,9 @@ npm run build
 npm run preview
 ```
 
+## Live link
+https://piyushoutthere-spec.github.io/Personal-Site/
+
 ## Deploy to GitHub Pages
 
 1. `vite.config.ts` uses `base: './'`, so the built `dist/` bundle works on both user sites (`username.github.io`) and project subpaths (`username.github.io/repo-name/`).
